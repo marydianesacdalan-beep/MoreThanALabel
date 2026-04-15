@@ -1,0 +1,199 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(#FAF0E6);
+    color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffd6ff;
+}
+
+nav .logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.home-header .logo-circle {
+    width: 120px;
+    height: 120px;
+    margin: auto;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+}
+
+.home-logo {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.vm-section, .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.resource, .faq {
+    background-color: white;
+    color: #333;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.resource h3 {
+    margin-top: 0;
+    color: #4A90E2;
+}
+
+.resource a {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.faq {
+    border-left: 5px solid #FFD700;
+}
+
+.contact-container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 30px;
+}
+
+.contact-info {
+flex: 1;
+text-align: center;
+}
+
+.contact-center {
+flex: 1;
+text-align: center;
+}
+
+.logo-circle {
+width: 120px;
+height: 120px;
+margin: auto;
+border-radius: 50%;
+background: rgba(255,255,255,0.2);
+display: flex;
+align-items: center;
+justify-content: center;
+backdrop-filter: blur(10px);
+margin-bottom: 15px;
+}
+
+.social {
+color: black;
+}
+
+.message-section {
+padding: 20px;
+}
+
+form {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+input, textarea {
+padding: 10px;
+border-radius: 8px;
+border: none;
+}
+
+button {
+padding: 10px;
+border: none;
+border-radius: 8px;
+background: #ffffff;
+cursor: pointer;
+}
+
+button:hover {
+background: #ddd;
+}
+
+@media (max-width: 768px) {
+.contact-container {
+flex-direction: column;
+text-align: center;
+gap: 20px;
+}
+}
